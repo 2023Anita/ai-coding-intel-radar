@@ -1,0 +1,23 @@
+"$schema" = "./node_modules/wrangler/config-schema.json"
+name = "ai-coding-intel"
+main = "src/index.mjs"
+compatibility_date = "2026-04-17"
+
+[observability]
+enabled = true
+
+[triggers]
+# 00:30 UTC = 08:30 Beijing time.
+crons = [ "30 0 * * *" ]
+
+[vars]
+RETENTION_DAYS = "30"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "ai-coding-intel"
+database_id = "REPLACE_WITH_D1_DATABASE_ID"
+
+[[r2_buckets]]
+binding = "RAW_BUCKET"
+bucket_name = "ai-coding-intel-raw"

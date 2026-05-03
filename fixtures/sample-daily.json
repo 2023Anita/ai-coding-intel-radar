@@ -1,0 +1,72 @@
+{
+  "date": "2026-05-03",
+  "generated_at": "2026-05-03T00:30:00.000Z",
+  "count": 5,
+  "items": [
+    {
+      "id": "sample-1",
+      "source": "github",
+      "category": "repo",
+      "title": "example/agent-workbench",
+      "url": "https://github.com/example/agent-workbench",
+      "published_at": "2026-05-02T12:00:00Z",
+      "discovered_at": "2026-05-03T00:30:00Z",
+      "summary_raw": "A workbench for building and evaluating coding agents.",
+      "metrics": { "stars": 1280, "forks": 80, "language": "TypeScript" },
+      "tags": ["github", "ai-coding", "new-fast", "typescript"],
+      "raw_ref": null
+    },
+    {
+      "id": "sample-2",
+      "source": "github",
+      "category": "repo",
+      "title": "example/mcp-debugger",
+      "url": "https://github.com/example/mcp-debugger",
+      "published_at": "2026-05-03T02:00:00Z",
+      "discovered_at": "2026-05-03T00:30:00Z",
+      "summary_raw": "Debugging tools for MCP servers and agent integrations.",
+      "metrics": { "stars": 430, "forks": 24, "language": "Go" },
+      "tags": ["github", "ai-coding", "fresh", "go"],
+      "raw_ref": null
+    },
+    {
+      "id": "sample-3",
+      "source": "openai",
+      "category": "changelog",
+      "title": "OpenAI API Changelog",
+      "url": "https://platform.openai.com/docs/changelog",
+      "published_at": null,
+      "discovered_at": "2026-05-03T00:30:00Z",
+      "summary_raw": "Official API updates and model release notes.",
+      "metrics": {},
+      "tags": ["openai", "api", "codex", "official"],
+      "raw_ref": null
+    },
+    {
+      "id": "sample-4",
+      "source": "anthropic",
+      "category": "changelog",
+      "title": "Claude Code Changelog",
+      "url": "https://code.claude.com/docs/en/changelog",
+      "published_at": null,
+      "discovered_at": "2026-05-03T00:30:00Z",
+      "summary_raw": "Official Claude Code release notes.",
+      "metrics": {},
+      "tags": ["anthropic", "claude-code", "official"],
+      "raw_ref": null
+    },
+    {
+      "id": "sample-5",
+      "source": "google",
+      "category": "changelog",
+      "title": "Gemini API Release Notes",
+      "url": "https://ai.google.dev/gemini-api/docs/changelog",
+      "published_at": null,
+      "discovered_at": "2026-05-03T00:30:00Z",
+      "summary_raw": "Gemini API model and platform updates.",
+      "metrics": {},
+      "tags": ["google", "gemini", "official"],
+      "raw_ref": null
+    }
+  ]
+}

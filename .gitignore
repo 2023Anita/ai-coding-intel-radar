@@ -1,0 +1,10 @@
+node_modules/
+.env
+.env.*
+!.env.example
+.wrangler/
+.dev.vars
+dist/
+coverage/
+.DS_Store
+npm-debug.log*

@@ -1,0 +1,34 @@
+{
+  "name": "ai-coding-intel-cloudflare",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Cloudflare Worker + local Codex sync pipeline for AI coding intelligence.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/2023Anita/ai-coding-intel-radar.git"
+  },
+  "keywords": [
+    "cloudflare-workers",
+    "codex",
+    "obsidian",
+    "ai-coding",
+    "github-trending",
+    "automation",
+    "second-brain",
+    "developer-tools"
+  ],
+  "scripts": {
+    "dev": "wrangler dev --test-scheduled",
+    "deploy": "wrangler deploy",
+    "test": "node --test",
+    "sync:sample": "node scripts/sync-to-obsidian.mjs --input fixtures/sample-daily.json --date 2026-05-03",
+    "sync:local": "node scripts/sync-to-obsidian.mjs --local-collect",
+    "sync": "node scripts/sync-to-obsidian.mjs",
+    "sync:daily": "bash scripts/run-daily-sync.sh"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20260417.0",
+    "wrangler": "^4.7.2"
+  }
+}
