@@ -12,6 +12,45 @@
 
 ![AI Coding Intel Radar architecture](assets/hero-architecture.png)
 
+## 作者与技术栈
+
+这个项目来自一个真实的个人自动化工作流：由 Anita 设计和维护，用 Codex 协作实现，以 Cloudflare 作为云端采集层，并把结果沉淀到 Obsidian 第二大脑。
+
+<table>
+  <tr>
+    <td align="center" width="25%">
+      <a href="https://github.com/2023Anita">
+        <img src="https://github.com/2023Anita.png?size=120" width="72" height="72" alt="Anita GitHub avatar" />
+      </a>
+      <br />
+      <strong>Anita</strong>
+      <br />
+      <sub>Creator & Maintainer</sub>
+    </td>
+    <td align="center" width="25%">
+      <img src="https://cdn.simpleicons.org/openai/111827" width="72" height="72" alt="Codex / OpenAI logo" />
+      <br />
+      <strong>Codex</strong>
+      <br />
+      <sub>Local automation & Markdown rendering</sub>
+    </td>
+    <td align="center" width="25%">
+      <img src="https://cdn.simpleicons.org/cloudflare/F38020" width="72" height="72" alt="Cloudflare logo" />
+      <br />
+      <strong>Cloudflare</strong>
+      <br />
+      <sub>Workers, Cron, D1, R2</sub>
+    </td>
+    <td align="center" width="25%">
+      <img src="https://cdn.simpleicons.org/obsidian/7C3AED" width="72" height="72" alt="Obsidian logo" />
+      <br />
+      <strong>Obsidian</strong>
+      <br />
+      <sub>Second brain inbox</sub>
+    </td>
+  </tr>
+</table>
+
 ## 为什么做这个
 
 AI Coding 的信息更新太快：GitHub 新项目、官方 changelog、Claude Code 能力变化、Codex 生态、Gemini CLI 工具链，分散在不同地方。这个模板把它们变成一个低消耗情报雷达：
@@ -197,6 +236,45 @@ MIT
 A Cloudflare + Codex + Obsidian template for building a daily AI Coding intelligence radar.
 
 It watches fast-moving AI Coding signals from GitHub, Codex, Claude Code, Gemini, and official changelogs, then writes a Chinese reading-card note into your Obsidian `raw/inbox`.
+
+## Creator & Stack
+
+This project comes from a real personal automation workflow: designed and maintained by Anita, implemented with Codex, powered by Cloudflare, and archived into an Obsidian second brain.
+
+<table>
+  <tr>
+    <td align="center" width="25%">
+      <a href="https://github.com/2023Anita">
+        <img src="https://github.com/2023Anita.png?size=120" width="72" height="72" alt="Anita GitHub avatar" />
+      </a>
+      <br />
+      <strong>Anita</strong>
+      <br />
+      <sub>Creator & Maintainer</sub>
+    </td>
+    <td align="center" width="25%">
+      <img src="https://cdn.simpleicons.org/openai/111827" width="72" height="72" alt="Codex / OpenAI logo" />
+      <br />
+      <strong>Codex</strong>
+      <br />
+      <sub>Local automation & Markdown rendering</sub>
+    </td>
+    <td align="center" width="25%">
+      <img src="https://cdn.simpleicons.org/cloudflare/F38020" width="72" height="72" alt="Cloudflare logo" />
+      <br />
+      <strong>Cloudflare</strong>
+      <br />
+      <sub>Workers, Cron, D1, R2</sub>
+    </td>
+    <td align="center" width="25%">
+      <img src="https://cdn.simpleicons.org/obsidian/7C3AED" width="72" height="72" alt="Obsidian logo" />
+      <br />
+      <strong>Obsidian</strong>
+      <br />
+      <sub>Second brain inbox</sub>
+    </td>
+  </tr>
+</table>
 
 ## Why
 
