@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Cloudflare icon">
+  <defs>
+    <linearGradient id="cf-bg" x1="21" y1="23" x2="96" y2="95" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F97316"/>
+      <stop offset="1" stop-color="#F59E0B"/>
+    </linearGradient>
+  </defs>
+  <rect width="120" height="120" rx="28" fill="#FFF7ED"/>
+  <path d="M38 76h50c10 0 18-7 18-17 0-9-7-16-16-17-4-15-18-25-34-22-14 2-24 13-26 27-10 1-17 8-17 17 0 7 6 12 25 12z" fill="url(#cf-bg)"/>
+  <path d="M37 76h51c7 0 13-3 16-8H39c-13 0-21-2-24-7-1 2-2 4-2 7 0 6 6 8 24 8z" fill="#EA580C" opacity=".55"/>
+  <circle cx="82" cy="40" r="13" fill="#FDBA74" opacity=".55"/>
+</svg>

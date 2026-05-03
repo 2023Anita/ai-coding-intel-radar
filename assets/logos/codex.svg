@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Codex icon">
+  <defs>
+    <linearGradient id="codex-bg" x1="18" y1="12" x2="102" y2="108" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#111827"/>
+      <stop offset="1" stop-color="#0F766E"/>
+    </linearGradient>
+  </defs>
+  <rect width="120" height="120" rx="28" fill="url(#codex-bg)"/>
+  <circle cx="94" cy="28" r="8" fill="#22C55E"/>
+  <path d="M36 41l23 19-23 19" fill="none" stroke="#F8FAFC" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M61 80h27" fill="none" stroke="#F8FAFC" stroke-width="10" stroke-linecap="round"/>
+  <path d="M20 96c18 8 61 11 84-9" fill="none" stroke="#5EEAD4" stroke-width="5" stroke-linecap="round" opacity=".45"/>
+</svg>

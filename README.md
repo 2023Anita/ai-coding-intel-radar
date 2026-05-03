@@ -28,21 +28,21 @@
       <sub>Creator & Maintainer</sub>
     </td>
     <td align="center" width="25%">
-      <img src="https://cdn.simpleicons.org/openai/111827" width="72" height="72" alt="Codex / OpenAI logo" />
+      <img src="assets/logos/codex.svg" width="72" height="72" alt="Codex icon" />
       <br />
       <strong>Codex</strong>
       <br />
       <sub>Local automation & Markdown rendering</sub>
     </td>
     <td align="center" width="25%">
-      <img src="https://cdn.simpleicons.org/cloudflare/F38020" width="72" height="72" alt="Cloudflare logo" />
+      <img src="assets/logos/cloudflare.svg" width="72" height="72" alt="Cloudflare logo" />
       <br />
       <strong>Cloudflare</strong>
       <br />
       <sub>Workers, Cron, D1, R2</sub>
     </td>
     <td align="center" width="25%">
-      <img src="https://cdn.simpleicons.org/obsidian/7C3AED" width="72" height="72" alt="Obsidian logo" />
+      <img src="assets/logos/obsidian.svg" width="72" height="72" alt="Obsidian logo" />
       <br />
       <strong>Obsidian</strong>
       <br />
@@ -253,21 +253,21 @@ This project comes from a real personal automation workflow: designed and mainta
       <sub>Creator & Maintainer</sub>
     </td>
     <td align="center" width="25%">
-      <img src="https://cdn.simpleicons.org/openai/111827" width="72" height="72" alt="Codex / OpenAI logo" />
+      <img src="assets/logos/codex.svg" width="72" height="72" alt="Codex icon" />
       <br />
       <strong>Codex</strong>
       <br />
       <sub>Local automation & Markdown rendering</sub>
     </td>
     <td align="center" width="25%">
-      <img src="https://cdn.simpleicons.org/cloudflare/F38020" width="72" height="72" alt="Cloudflare logo" />
+      <img src="assets/logos/cloudflare.svg" width="72" height="72" alt="Cloudflare logo" />
       <br />
       <strong>Cloudflare</strong>
       <br />
       <sub>Workers, Cron, D1, R2</sub>
     </td>
     <td align="center" width="25%">
-      <img src="https://cdn.simpleicons.org/obsidian/7C3AED" width="72" height="72" alt="Obsidian logo" />
+      <img src="assets/logos/obsidian.svg" width="72" height="72" alt="Obsidian logo" />
       <br />
       <strong>Obsidian</strong>
       <br />
